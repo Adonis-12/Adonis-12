@@ -2,7 +2,7 @@
 <h3 align="center">A passionate backend developer from India</h3>
 
 # 👦🏻 About Me:
-🔭 I’m currently working on lockr, a side project. <a href='https://github.com/Adonis-12/lockr'>Project Link</a><br><br>⚡ Fun fact : **I'm Batman**
+🔭 I’m currently working on daylog, a side project. <a href='https://github.com/Adonis-12/daylog'>Project Link</a><br><br>⚡ Fun fact : **I'm Batman**
 
 
 ## 🌐 Socials:
