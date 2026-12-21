@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Mayank Banga</h1>
-<h3 align="center">A passionate full stack developer from India</h3>
+<h3 align="center">A passionate backend developer from India</h3>
 
 # 👦🏻 About Me:
 🔭 I’m currently working on lockr, a side project. <a href='https://github.com/Adonis-12/lockr'>Project Link</a><br><br>⚡ Fun fact : **I'm Batman**
