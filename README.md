@@ -2,7 +2,7 @@
 <h3 align="center">A passionate backend developer from India</h3>
 
 # 👦🏻 About Me:
-🔭 I’m currently working on daylog, a side project. <a href='https://github.com/Adonis-12/daylog'>Project Link</a><br><br>⚡ Fun fact : **I'm Batman**
+🔭 I’m currently working on daylog, a side project. <a href='https://github.com/Adonis-12/daylog'>Project Link</a><br><br> **We don't live in a world that's fair, We live in this one**
 
 
 ## 🌐 Socials:
